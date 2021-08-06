@@ -1,7 +1,7 @@
 #include <wolfssl/options.h>
 #include <wolfssl/wolfcrypt/sha3.h>
 
-#include "hash.h"
+#include "../hash.h"
 
 int calcHash(uint8_t* data, size_t dataLen, uint8_t* out, size_t outLen)
 {

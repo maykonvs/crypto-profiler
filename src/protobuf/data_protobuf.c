@@ -1,6 +1,6 @@
 #include <string.h>
 
-#include "data.h"
+#include "../data.h"
 
 // {"data": "Exemplo de payload!"}
 // Serializado utilizando protobuf através da ferramento online http://yura415.github.io/js-protobuf-encode-decode/

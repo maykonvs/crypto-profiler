@@ -1,6 +1,6 @@
 #include <string.h>
 
-#include "receive.h"
+#include "../receive.h"
 
 uint8_t signature[] = 
 {

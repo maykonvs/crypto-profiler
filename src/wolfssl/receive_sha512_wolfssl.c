@@ -1,6 +1,6 @@
 #include <string.h>
 
-#include "receive.h"
+#include "../receive.h"
 
 static uint8_t hash[] = 
 { 

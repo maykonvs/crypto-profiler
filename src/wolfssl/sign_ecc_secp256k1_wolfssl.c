@@ -4,7 +4,7 @@
 #include <wolfssl/wolfcrypt/ecc.h>
 
 #include "ecc_keys.h"
-#include "sign.h"
+#include "../sign.h"
 
 int sign(uint8_t* hash, size_t hashLen, uint8_t* out, size_t outLen)
 {

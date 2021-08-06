@@ -2,9 +2,9 @@
 #include <wolfssl/options.h>
 #include <wolfssl/wolfcrypt/rsa.h>
 
-#include "sign.h"
-#include "keys.h"
-#include "print.h"
+#include "../sign.h"
+#include "rsa_keys.h"
+#include "../print.h"
 
 const int signatureSize;
 
