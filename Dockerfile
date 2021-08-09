@@ -16,7 +16,13 @@ WORKDIR /usr/local/src
 RUN git clone https://github.com/wolfssl/wolfssl.git
 WORKDIR /usr/local/src/wolfssl
 RUN ./autogen.sh
+# Instalando a biblioteca no compilador padrão (gcc)
 RUN ./configure --enable-sha3 --enable-sha512 --enable-ecc --enable-ecccustcurves --enable-eccencrypt CFLAGS="-DHAVE_ECC_KOBLITZ"
+RUN make
+RUN make install
+RUN ldconfig
+# Instalando a biblioteca no compilador arm (arm-linux-gnueabihf-gcc)
+RUN --host=arm-linux CC=arm-linux-gnueabihf-gcc LD=arm-linux-gnueabihf-ld AR=arm-linux-gnueabihf-ar RANLIB=arm-linux-gnueabihf-ranlib --prefix='/usr/arm-linux-gnueabihf/' --enable-static --enable-sha3 --enable-sha512 --enable-ecc --enable-ecccustcurves --enable-eccencrypt CFLAGS="-DHAVE_ECC_KOBLITZ -mfloat-abi=hard" CPPFLAGS="-I./"
 RUN make
 RUN make install
 RUN ldconfig
