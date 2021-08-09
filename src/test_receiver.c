@@ -1,8 +1,8 @@
-#include "data.h"
+#include "data/data.h"
 #include "errors.h"
-#include "hash.h"
-#include "receive.h"
-#include "sign.h"
+#include "hash/hash.h"
+#include "receive/receive.h"
+#include "sign/sign.h"
 
 #ifdef PRINT
 #include <stdio.h>
