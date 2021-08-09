@@ -1,0 +1,4 @@
+[submodule "sim/gem5"]
+	path = sim/gem5
+	url = git@gitlab.com:ppgcomp-gem5/gem5.git
+	branch = crypto-profiler
