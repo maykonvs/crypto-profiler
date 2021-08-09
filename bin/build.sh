@@ -1,14 +1,21 @@
 #!/bin/bash
 
-SRC_FOLDER='/workspaces/crypto-profiler/src'
-OUTPUT_FOLDER='/workspaces/crypto-profiler/build'
+WORKSPACE_FOLDER='/workspaces/crypto-profiler'
+SRC_FOLDER=$WORKSPACE_FOLDER/src
+
+if [ "$1" = "arm" ];
+then
+    COMPILER='arm-linux-gnueabihf-gcc'
+    COMPILER_FLAGS='--static -mfloat-abi=hard'
+    OUTPUT_FOLDER=$WORKSPACE_FOLDER/build/arm
+else
+    COMPILER='gcc'
+    COMPILER_FLAGS=''
+    OUTPUT_FOLDER=$WORKSPACE_FOLDER/build/current
+fi
 
 rm -rf $OUTPUT_FOLDER
-mkdir $OUTPUT_FOLDER
-
-COMPILER='gcc'
-
-COMPILER_FLAGS=''
+mkdir -p $OUTPUT_FOLDER
 
 LINKER_DEFINES='-DPRINT'
 #LINKER_DEFINES=''
