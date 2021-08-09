@@ -10,7 +10,7 @@
 #include <wolfssl/wolfcrypt/ecc.h>
 
 #include "payload_padded.h"
-#include "ecc_keys.h"
+#include "../ecc_keys.h"
 
 int main()
 {

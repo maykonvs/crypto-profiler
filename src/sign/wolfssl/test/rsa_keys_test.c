@@ -9,7 +9,7 @@
 #include <wolfssl/wolfcrypt/rsa.h>
 
 #include "payload.h"
-#include "keys.h"
+#include "../rsa_keys.h"
 
 int main()
 {
