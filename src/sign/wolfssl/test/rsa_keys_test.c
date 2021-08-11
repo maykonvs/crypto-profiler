@@ -26,7 +26,7 @@ int main()
         return -1;
     }
 
-    byte out[128];
+    byte out[512];
 
     RNG encryptRng;
     wc_InitRng(&encryptRng);

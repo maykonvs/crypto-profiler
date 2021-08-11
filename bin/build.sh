@@ -6,7 +6,7 @@ SRC_FOLDER=$WORKSPACE_FOLDER/src
 if [ "$1" = "arm" ];
 then
     COMPILER='arm-linux-gnueabihf-gcc'
-    COMPILER_FLAGS='--static -mfloat-abi=hard'
+    COMPILER_FLAGS='--static'
     OUTPUT_FOLDER=$WORKSPACE_FOLDER/build/arm
 else
     COMPILER='gcc'
@@ -17,8 +17,8 @@ fi
 rm -rf $OUTPUT_FOLDER
 mkdir -p $OUTPUT_FOLDER
 
-# LINKER_DEFINES='-DPRINT'
-LINKER_DEFINES=''
+LINKER_DEFINES='-DPRINT'
+# LINKER_DEFINES=''
 HASH_LINKER_DEFINES=''
 SIGN_LINKER_DEFINES='-DSIGN_DATA'
 

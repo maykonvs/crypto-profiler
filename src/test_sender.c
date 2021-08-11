@@ -12,7 +12,7 @@
 #define DATA_SIZE 256
 #define HASH_SIZE   256
 #ifdef SIGN_DATA
-#define SIGNATURE_SIZE    256
+#define SIGNATURE_SIZE    512
 #endif
 
 #ifndef LOOP_COUNT

@@ -145,3 +145,8 @@ $RECYCLE.BIN/
 
 # Windows shortcuts
 *.lnk
+
+
+# Projeto
+
+benchmarks/
