@@ -3,7 +3,7 @@ FROM ubuntu:18.04
 # TODO: Instalar telnet
 RUN apt -y update
 RUN apt -y upgrade
-RUN apt -y install git swig g++-6 m4 python-pip libgoogle-perftools-dev g++ zlib1g-dev
+RUN apt -y install git swig g++-6 m4 python-pip libgoogle-perftools-dev g++ zlib1g-dev telnet
 RUN apt -y install gcc-arm-linux-gnueabihf autoconf libtool wget make
 RUN apt -y clean
 
