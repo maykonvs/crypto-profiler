@@ -2,3 +2,7 @@
 	path = sim/gem5
 	url = git@gitlab.com:ppgcomp-gem5/gem5.git
 	branch = crypto-profiler
+[submodule "sim/gemstone-gem5-auto"]
+	path = sim/gemstone-gem5-auto
+	url = git@gitlab.com:ppgcomp-gem5/gemstone-gem5-auto.git
+	branch = crypto-profiler
