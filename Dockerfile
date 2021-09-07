@@ -32,4 +32,7 @@ RUN ldconfig
 # Necessário download destas imagens (bash bin/download_gemstone_fs.sh)
 ENV M5_PATH="/workspaces/crypto-profiler/sim/imgs/full_system/"
 
+# Biblioteca python requisito do gemstone
+RUN pip install pandas==0.24.2
+
 ENTRYPOINT bash
