@@ -28,4 +28,8 @@ RUN make
 RUN make install
 RUN ldconfig
 
+# Variável de ambiente apontando para a pasta com as imagens de simulação do gemstone.
+# Necessário download destas imagens (bash bin/download_gemstone_fs.sh)
+ENV M5_PATH="/workspaces/crypto-profiler/sim/imgs/full_system/"
+
 ENTRYPOINT bash
